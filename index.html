@@ -1015,6 +1015,18 @@
       else playWeddingAudio();
     }
 
+    // Automatically pause BGM when the tab loses focus and resume when returning
+    let wasPlayingBeforeHide = false;
+    document.addEventListener("visibilitychange", () => {
+      if (document.hidden) {
+        wasPlayingBeforeHide = isPlaying;
+        if (isPlaying) pauseWeddingAudio();
+      } else if (wasPlayingBeforeHide) {
+        wasPlayingBeforeHide = false;
+        playWeddingAudio();
+      }
+    });
+
     // 7. Customization Modal Handlers
     const modal = document.getElementById("editor-modal");
     document.getElementById("open-editor-btn")?.addEventListener("click", () => {
