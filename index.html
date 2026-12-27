@@ -1187,28 +1187,8 @@
 
     document.getElementById("replay-moon-story-btn")?.addEventListener("click", playMoonStory);
 
-    // Reliable new-tab/app launcher for Google Maps links
-    function openMapsLink(e) {
-      e.preventDefault();
-      const url = WEDDING_CONFIG.mapsUrl;
-      const win = window.open(url, "_blank", "noopener,noreferrer");
-      if (!win || win.closed || typeof win.closed === "undefined") {
-        // Fallback: copy link if the sandboxed preview blocks popups/new tabs
-        if (navigator.clipboard && navigator.clipboard.writeText) {
-          navigator.clipboard.writeText(url).then(() => {
-            showToast("Popup blocked — Maps link copied!");
-          }).catch(() => {
-            window.location.href = url;
-          });
-        } else {
-          window.location.href = url;
-        }
-      }
-    }
-
-    document.querySelectorAll("[data-maps-link]").forEach((el) => {
-      el.addEventListener("click", openMapsLink);
-    });
+    // Let native <a href target="_blank" rel="noopener noreferrer"> links open Google Maps directly
+    // (avoids blank tabs caused by window.open() with noopener in browsers/in-app webviews)
 
     window.addEventListener("DOMContentLoaded", () => {
       renderToranam();
