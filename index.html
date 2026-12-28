@@ -1,21 +1,3 @@
-
-
-
-
-Gowtham Prasath
-Plus
-
-Shubha Vivaham — Purple & Gold
-
-
-
-Code
-
-Preview
-
-Export
-
-
 <!DOCTYPE html>
 <html lang="en" class="scroll-smooth">
 <head>
@@ -23,15 +5,15 @@ Export
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Shubha Vivaham | Gowtham Prasath &amp; Tharani</title>
   <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23240b36'/%3E%3Crect x='3' y='3' width='58' height='58' rx='11' fill='none' stroke='%23d4af37' stroke-width='2.5'/%3E%3Ctext x='50%25' y='54%25' dominant-baseline='middle' text-anchor='middle' fill='%23f3d778' font-family='Georgia, serif' font-weight='bold' font-size='28' letter-spacing='1'%3EGT%3C/text%3E%3C/svg%3E" />
-​
+
   <!-- Tailwind CSS -->
   <script src="https://cdn.tailwindcss.com"></script>
-​
+
   <!-- Google Fonts -->
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Cinzel+Decorative:wght@400;700;900&family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500&family=Great+Vibes&family=Inter:wght@400;500;600&display=swap" rel="stylesheet" />
-​
+
   <script>
     tailwind.config = {
       theme: {
@@ -70,7 +52,7 @@ Export
       }
     };
   </script>
-​
+
   <style>
     /* Regal purple & gold backdrop */
     body {
@@ -81,13 +63,13 @@ Export
       color: #fffdf7;
       overflow-x: hidden;
     }
-​
+
     /* Subtle Kolam dot overlay */
     .kolam-bg {
       background-image: radial-gradient(rgba(243, 215, 120, 0.16) 1.5px, transparent 1.5px);
       background-size: 28px 28px;
     }
-​
+
     /* Prevent top clipping on cursive names */
     .script-safe {
       padding-top: 0.35em;
@@ -95,7 +77,7 @@ Export
       line-height: 1.3;
       overflow: visible;
     }
-​
+
     /* Swaying Banana Leaves */
     @keyframes swayLeft {
       0%, 100% { transform: rotate(-2deg) skewY(0deg); }
@@ -113,7 +95,7 @@ Export
       transform-origin: bottom right;
       animation: swayRight 7s ease-in-out infinite;
     }
-​
+
     /* Hanging Temple Bells */
     @keyframes bellSwing {
       0%, 100% { transform: rotate(-4deg); }
@@ -123,7 +105,7 @@ Export
       transform-origin: top center;
       animation: bellSwing 4.5s ease-in-out infinite;
     }
-​
+
     /* Falling Jasmine & Marigold Petals */
     @keyframes petalFall {
       0% {
@@ -144,7 +126,7 @@ Export
       z-index: 15;
       animation: petalFall linear infinite;
     }
-​
+
     /* Audio Equalizer Bars */
     @keyframes eqPulse {
       0%, 100% { height: 4px; }
@@ -159,7 +141,7 @@ Export
     .playing .eq-bar:nth-child(1) { animation: eqPulse 0.9s ease-in-out infinite; }
     .playing .eq-bar:nth-child(2) { animation: eqPulse 0.6s ease-in-out infinite 0.15s; }
     .playing .eq-bar:nth-child(3) { animation: eqPulse 1.1s ease-in-out infinite 0.3s; }
-​
+
     /* Ornate Gold Cards */
     .gold-card {
       background: linear-gradient(145deg, rgba(59, 19, 84, 0.88) 0%, rgba(27, 7, 41, 0.94) 100%);
@@ -168,13 +150,13 @@ Export
       box-shadow: 0 14px 36px rgba(0, 0, 0, 0.55), inset 0 0 0 4px rgba(212, 175, 55, 0.14);
       color: #fffdf7;
     }
-​
+
     .gold-text-gradient {
       background: linear-gradient(180deg, #fffdf7 0%, #f3d778 48%, #d4af37 100%);
       -webkit-background-clip: text;
       -webkit-text-fill-color: transparent;
     }
-​
+
     .shimmer-btn {
       background: linear-gradient(135deg, #d4af37 0%, #f3d778 50%, #b88a1e 100%);
       background-size: 200% auto;
@@ -185,7 +167,7 @@ Export
       transform: translateY(-2px);
       box-shadow: 0 10px 24px rgba(212, 175, 55, 0.38);
     }
-​
+
     /* Temple Door Curtain Overlay */
     #intro-curtain {
       transition: opacity 0.9s ease, visibility 0.9s ease;
@@ -207,7 +189,7 @@ Export
     #intro-curtain.opened .door-right {
       transform: translateX(100%);
     }
-​
+
     @keyframes gentlePulseGlow {
       0%, 100% {
         box-shadow: 0 0 18px rgba(212, 175, 55, 0.45), 0 0 0 0 rgba(243, 215, 120, 0.55);
@@ -219,7 +201,7 @@ Export
     .pulse-gold {
       animation: gentlePulseGlow 2.4s ease-in-out infinite;
     }
-​
+
     @keyframes slowSpin {
       from { transform: rotate(0deg); }
       to { transform: rotate(360deg); }
@@ -227,7 +209,7 @@ Export
     .mandala-spin {
       animation: slowSpin 48s linear infinite;
     }
-​
+
     @keyframes sparkFloat {
       0%, 100% { transform: translateY(0) scale(1); opacity: 0.35; }
       50% { transform: translateY(-14px) scale(1.25); opacity: 0.9; }
@@ -235,7 +217,7 @@ Export
     .spark-float {
       animation: sparkFloat 4.8s ease-in-out infinite;
     }
-​
+
     /* Secret 5-second hold progress bar on Open Invitation button */
     #open-invitation-btn {
       position: relative;
@@ -253,7 +235,7 @@ Export
       pointer-events: none;
       transition: width 0.1s linear;
     }
-​
+
     /* Moon & Back Story Animation Keyframes */
     @keyframes boyBoardAndReturn {
       0%, 10% { opacity: 1; transform: translate(0px, 0px); }
@@ -266,7 +248,7 @@ Export
     .boy-trip-animate {
       animation: boyBoardAndReturn 8s ease-in-out forwards;
     }
-​
+
     @keyframes rocketJourney {
       0%, 24% { transform: translate(0px, 0px) rotate(0deg) scale(1); opacity: 1; }
       44% { transform: translate(62px, -182px) rotate(-18deg) scale(0.62); opacity: 1; }
@@ -277,7 +259,7 @@ Export
     .rocket-animate {
       animation: rocketJourney 8s cubic-bezier(0.45, 0.05, 0.55, 0.95) forwards;
     }
-​
+
     @keyframes flameFlicker {
       0%, 24% { opacity: 0; }
       26%, 44% { opacity: 1; }
@@ -288,7 +270,7 @@ Export
     .rocket-flame-animate {
       animation: flameFlicker 8s linear forwards;
     }
-​
+
     @keyframes bouquetReveal {
       0%, 84% { opacity: 0; transform: translate(0px, 8px) scale(0.5); }
       92%, 100% { opacity: 1; transform: translate(-26px, -4px) scale(1); }
@@ -296,13 +278,13 @@ Export
     .bouquet-animate {
       animation: bouquetReveal 8s ease-out forwards;
     }
-​
+
     .custom-scroll::-webkit-scrollbar { width: 6px; }
     .custom-scroll::-webkit-scrollbar-thumb { background: #d4af37; border-radius: 9999px; }
   </style>
 </head>
 <body class="font-sans antialiased relative selection:bg-gold-antique selection:text-royal-deep overflow-hidden">
-​
+
   <!-- Full-Screen Temple Door Cover Overlay -->
   <div id="intro-curtain" class="fixed inset-0 z-50 flex items-center justify-center overflow-hidden" role="dialog" aria-modal="true" aria-label="Wedding Invitation Cover">
     <div class="door-panel door-left absolute inset-y-0 left-0 w-1/2 border-r-2 border-gold-antique/60 kolam-bg overflow-hidden">
@@ -320,7 +302,7 @@ Export
         <circle cx="24" cy="24" r="4" fill="#f3d778" />
       </svg>
     </div>
-​
+
     <div class="door-panel door-right absolute inset-y-0 right-0 w-1/2 border-l-2 border-gold-antique/60 kolam-bg overflow-hidden">
       <!-- Decorative right-door temple arch filigree -->
       <svg class="absolute bottom-0 left-0 h-full w-auto opacity-20 pointer-events-none" viewBox="0 0 320 800" fill="none" aria-hidden="true" style="transform: scaleX(-1);">
@@ -336,7 +318,7 @@ Export
         <circle cx="24" cy="24" r="4" fill="#f3d778" />
       </svg>
     </div>
-​
+
     <!-- Ambient Golden Diya Sparks -->
     <div class="absolute inset-0 pointer-events-none z-0" aria-hidden="true">
       <span class="spark-float absolute top-[18%] left-[16%] w-1.5 h-1.5 rounded-full bg-gold-soft"></span>
@@ -346,7 +328,7 @@ Export
       <span class="spark-float absolute top-[52%] left-[10%] w-1.5 h-1.5 rounded-full bg-gold-soft" style="animation-delay: 1.7s;"></span>
       <span class="spark-float absolute top-[48%] right-[10%] w-1.5 h-1.5 rounded-full bg-gold-soft" style="animation-delay: 2.9s;"></span>
     </div>
-​
+
     <!-- Rotating Golden Mandala Halo -->
     <div class="absolute inset-0 flex items-center justify-center pointer-events-none z-0" aria-hidden="true">
       <svg class="mandala-spin w-[420px] h-[420px] sm:w-[560px] sm:h-[560px] opacity-25" viewBox="0 0 400 400" fill="none">
@@ -363,12 +345,12 @@ Export
         </g>
       </svg>
     </div>
-​
+
     <div id="intro-content" class="relative z-10 w-full max-w-md sm:max-w-lg mx-4 px-5 sm:px-8 py-6 sm:py-8 rounded-3xl bg-royal-deep/90 border-2 border-gold-antique/80 shadow-2xl text-center overflow-visible">
       <p class="font-display text-xs sm:text-sm tracking-[0.28em] text-gold-soft uppercase mb-2">
         Shubha Vivaham
       </p>
-​
+
       <!-- Glowing Diya Emblem -->
       <div class="mx-auto mb-3 w-12 h-12 rounded-full bg-gold-antique/15 border border-gold-antique/60 flex items-center justify-center">
         <svg class="w-7 h-7 text-gold-soft" viewBox="0 0 64 64" fill="currentColor" aria-hidden="true">
@@ -377,36 +359,36 @@ Export
           <rect x="24" y="53" width="16" height="4" rx="2" fill="#b88a1e" />
         </svg>
       </div>
-​
+
       <h1 id="cover-couple-names" class="font-script script-safe text-3xl sm:text-5xl gold-text-gradient">
         Gowtham Prasath<br />
         <span class="font-serif italic text-2xl sm:text-3xl text-gold-soft">&amp;</span><br />
         Tharani
       </h1>
-​
+
       <p class="mt-2 font-serif text-base sm:text-lg text-ivory-sandal">
         February 9 – 10, 2027
       </p>
-​
+
       <button id="open-invitation-btn" type="button" class="shimmer-btn pulse-gold mt-5 inline-flex items-center justify-center gap-2 px-7 py-3 rounded-full text-royal-deep font-display text-xs sm:text-sm font-bold tracking-[0.2em] uppercase">
         <span id="open-hold-bar"></span>
         <span class="relative z-10">Open Invitation</span>
       </button>
     </div>
   </div>
-​
+
   <!-- Secret 5-Second Hold Animated Story Overlay ("To the Moon and Back") -->
   <div id="moon-story-overlay" class="fixed inset-0 z-[60] hidden items-center justify-center bg-[#090314]/95 p-4" role="dialog" aria-modal="true" aria-label="Love to the Moon and Back Animation">
     <div class="relative w-full max-w-lg rounded-3xl border-2 border-gold-antique/80 bg-gradient-to-b from-[#0b0624] via-[#1c0c3f] to-[#2e104d] p-4 sm:p-6 shadow-2xl overflow-hidden">
       <button id="close-moon-story-btn" type="button" class="absolute top-3 right-3 z-20 px-3 py-1 rounded-full bg-royal-deep/80 border border-gold-antique/60 text-gold-soft text-xs font-semibold hover:bg-royal-rich transition">
         Back to Invite
       </button>
-​
+
       <!-- Story Caption Bubble -->
       <div class="min-h-[3.2rem] flex items-center justify-center mb-2 pt-4">
         <p id="story-caption" class="font-serif italic text-lg sm:text-xl text-gold-soft text-center px-3"></p>
       </div>
-​
+
       <!-- Animated SVG Scene -->
       <svg id="moon-story-svg" viewBox="0 0 400 320" class="w-full h-auto rounded-2xl border border-gold-antique/30 bg-[#0d0826]" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
         <!-- Twinkling Stars -->
@@ -417,7 +399,7 @@ Export
         <circle cx="365" cy="110" r="1.5" fill="#fffdf7" opacity="0.75" />
         <circle cx="62" cy="128" r="1.6" fill="#f3d778" opacity="0.6" />
         <circle cx="152" cy="96" r="1.2" fill="#fffdf7" opacity="0.8" />
-​
+
         <!-- Glowing Crescent/Full Moon -->
         <g transform="translate(328, 62)">
           <circle cx="0" cy="0" r="38" fill="#f3d778" opacity="0.16" />
@@ -426,10 +408,10 @@ Export
           <circle cx="9" cy="6" r="5" fill="#d4af37" opacity="0.45" />
           <circle cx="5" cy="-11" r="2.5" fill="#d4af37" opacity="0.4" />
         </g>
-​
+
         <!-- Ground Horizon -->
         <ellipse cx="200" cy="316" rx="230" ry="38" fill="#3b1354" stroke="#d4af37" stroke-opacity="0.35" />
-​
+
         <!-- Girl (Left) — styled after the emerald green & gold saree photo -->
         <g transform="translate(115, 220)">
           <!-- Dark hair tied back -->
@@ -467,7 +449,7 @@ Export
           <line x1="-22" y1="39" x2="-19" y2="41" stroke="#d4af37" stroke-width="2.5" />
           <line x1="22" y1="34" x2="25" y2="36" stroke="#1b4d3e" stroke-width="2.5" />
         </g>
-​
+
         <!-- Boy (Right) — styled after the olive shirt, cream pants, curly hair & beard photo -->
         <g transform="translate(215, 220)">
           <g id="story-boy">
@@ -509,7 +491,7 @@ Export
             <path d="M22 32 L27 42" stroke="#d8a27e" stroke-width="5" stroke-linecap="round" />
           </g>
         </g>
-​
+
         <!-- Flower Bouquet (handed to girl at the end) -->
         <g transform="translate(200, 250)">
           <g id="story-bouquet" opacity="0">
@@ -523,7 +505,7 @@ Export
             <circle cx="4" cy="6" r="4" fill="#22c55e" />
           </g>
         </g>
-​
+
         <!-- Rocket (parked right next to the boy on the ground) -->
         <g transform="translate(274, 240)">
           <g id="story-rocket">
@@ -552,7 +534,7 @@ Export
           </g>
         </g>
       </svg>
-​
+
       <div class="mt-4 flex items-center justify-center gap-3">
         <button id="replay-moon-story-btn" type="button" class="shimmer-btn px-5 py-2 rounded-full text-royal-deep text-xs font-bold uppercase tracking-wider">
           Replay
@@ -560,7 +542,7 @@ Export
       </div>
     </div>
   </div>
-​
+
   <!-- Subtle Temple Gopuram Silhouette Backdrop -->
   <div class="fixed inset-x-0 bottom-0 pointer-events-none z-0 opacity-20 flex justify-center">
     <svg class="w-full max-w-5xl h-auto" viewBox="0 0 1200 340" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
@@ -571,7 +553,7 @@ Export
       <path d="M578 340 L578 278 Q600 254 622 278 L622 340 Z" fill="#1b0729" />
     </svg>
   </div>
-​
+
   <!-- Swaying Banana Trees (Left & Right) -->
   <div class="fixed bottom-0 -left-6 sm:-left-2 w-24 sm:w-40 md:w-48 pointer-events-none z-10 banana-left">
     <svg viewBox="0 0 180 420" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
@@ -581,7 +563,7 @@ Export
       <path d="M26 285 Q88 255 145 290 Q86 304 26 304 Z" fill="#2D5A27" />
     </svg>
   </div>
-​
+
   <div class="fixed bottom-0 -right-6 sm:-right-2 w-24 sm:w-40 md:w-48 pointer-events-none z-10 banana-right">
     <svg viewBox="0 0 180 420" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
       <path d="M154 420 Q146 260 158 110" stroke="#2D5A27" stroke-width="14" stroke-linecap="round" />
@@ -590,14 +572,14 @@ Export
       <path d="M154 285 Q92 255 35 290 Q94 304 154 304 Z" fill="#2D5A27" />
     </svg>
   </div>
-​
+
   <!-- Petals Container -->
   <div id="petals-container" class="fixed inset-0 pointer-events-none z-10 overflow-hidden"></div>
-​
+
   <!-- Top Mango Leaf Toranam Garland -->
   <header class="relative z-20">
     <div id="toranam-garland" class="w-full flex justify-between items-start overflow-hidden px-1"></div>
-​
+
     <!-- Hanging Temple Bells -->
     <div class="flex justify-between max-w-5xl mx-auto px-6 -mt-1">
       <div class="bell-swing">
@@ -616,10 +598,10 @@ Export
       </div>
     </div>
   </header>
-​
+
   <!-- Main Invitation Content -->
   <main class="relative z-20 max-w-4xl mx-auto px-4 sm:px-6 pt-4 pb-28 kolam-bg">
-​
+
     <!-- Hero Section -->
     <section class="text-center py-8 sm:py-12">
       <p class="font-display text-xs sm:text-sm tracking-[0.3em] text-gold-soft uppercase mb-3">
@@ -628,13 +610,13 @@ Export
       <p class="font-serif italic text-lg sm:text-xl text-ivory-sandal max-w-xl mx-auto mb-6">
         With the blessings of the Almighty and our elders, we joyfully invite you to celebrate the union of
       </p>
-​
+
       <h2 id="hero-couple-names" class="font-script script-safe text-4xl sm:text-6xl md:text-7xl gold-text-gradient">
         Gowtham Prasath<br />
         <span class="font-serif italic text-2xl sm:text-4xl text-gold-soft">&amp;</span><br />
         Tharani
       </h2>
-​
+
       <!-- Countdown Timer -->
       <div class="mt-8 grid grid-cols-4 gap-2 sm:gap-4 max-w-lg mx-auto">
         <div class="rounded-2xl bg-royal-rich/80 border border-gold-antique/60 py-3 sm:py-4 px-2">
@@ -655,7 +637,7 @@ Export
         </div>
       </div>
     </section>
-​
+
     <!-- Couple Photo Section -->
     <section class="my-8 flex justify-center">
       <div class="gold-card rounded-3xl p-4 sm:p-6 max-w-md w-full text-center">
@@ -675,7 +657,7 @@ Export
         </p>
       </div>
     </section>
-​
+
     <!-- Event Schedule Cards -->
     <section class="grid grid-cols-1 md:grid-cols-2 gap-6 my-6">
       <!-- Reception -->
@@ -700,7 +682,7 @@ Export
           </a>
         </div>
       </article>
-​
+
       <!-- Muhurtham -->
       <article class="gold-card rounded-3xl p-6 sm:p-7 text-ivory-warm flex flex-col justify-between">
         <div>
@@ -718,4 +700,542 @@ Export
           <a id="gcal-muhurtham-link" href="#" target="_blank" rel="noopener noreferrer" class="shimmer-btn flex-1 text-center px-4 py-2.5 rounded-full text-xs sm:text-sm font-semibold text-royal-deep">
             Google Calendar
           </a>
-          <a href="https://www.google.com/maps/
+          <a href="https://www.google.com/maps/search/?api=1&query=Aysha+Mahal+10+Palakkad+Coimbatore+Rd+Kasthuri+Nagar+Kuniyamuthur+Coimbatore+Tamil+Nadu+641008" data-maps-link class="px-4 py-2.5 rounded-full text-xs sm:text-sm font-semibold border border-gold-antique/70 text-gold-soft hover:bg-gold-antique hover:text-royal-deep transition">
+            Directions
+          </a>
+        </div>
+      </article>
+    </section>
+
+    <!-- Map & Location Section -->
+    <section class="gold-card rounded-3xl p-6 sm:p-8 text-ivory-warm my-8">
+      <div class="flex flex-col sm:flex-row sm:items-center sm:justify-between gap-4 mb-4">
+        <div>
+          <h3 class="font-display text-xl sm:text-2xl font-bold gold-text-gradient">Venue &amp; Location</h3>
+          <p id="map-venue-subtitle" class="text-sm text-ivory-sandal/85 mt-1">
+            Tap the map or button to open in Google Maps
+          </p>
+        </div>
+        <a href="https://www.google.com/maps/search/?api=1&query=Aysha+Mahal+10+Palakkad+Coimbatore+Rd+Kasthuri+Nagar+Kuniyamuthur+Coimbatore+Tamil+Nadu+641008" data-maps-link class="shimmer-btn inline-flex items-center justify-center px-5 py-2.5 rounded-full text-royal-deep font-semibold text-sm">
+          Open in Google Maps
+        </a>
+      </div>
+
+      <a href="https://www.google.com/maps/search/?api=1&query=Aysha+Mahal+10+Palakkad+Coimbatore+Rd+Kasthuri+Nagar+Kuniyamuthur+Coimbatore+Tamil+Nadu+641008" data-maps-link class="block relative rounded-2xl overflow-hidden border-2 border-gold-antique/70 group">
+        <iframe
+          title="Wedding Venue Map"
+          class="w-full h-64 sm:h-72 pointer-events-none"
+          loading="lazy"
+          referrerpolicy="no-referrer-when-downgrade"
+          src="https://www.google.com/maps?q=Aysha+Mahal,+10,+Palakkad+-+Coimbatore+Rd,+Kasthuri+Nagar,+Kuniyamuthur,+Coimbatore,+Tamil+Nadu+641008&output=embed">
+        </iframe>
+        <div class="absolute inset-0 bg-royal-deep/20 group-hover:bg-royal-deep/35 transition flex items-end justify-center p-4">
+          <span class="px-4 py-2 rounded-full bg-royal-deep/90 text-gold-soft text-xs sm:text-sm font-semibold border border-gold-antique/60 shadow">
+            Tap to Launch Maps App
+          </span>
+        </div>
+      </a>
+    </section>
+
+    <!-- Footer -->
+    <footer class="text-center pt-6 pb-8 border-t border-gold-antique/30">
+      <p id="footer-couple-names" class="font-script script-safe text-3xl sm:text-4xl gold-text-gradient">
+        Gowtham Prasath &amp; Tharani
+      </p>
+      <p class="text-xs sm:text-sm text-ivory-sandal/80 mt-2">
+        Warmest regards from both families
+      </p>
+    </footer>
+  </main>
+
+  <!-- Bottom-Left Edit Details Button -->
+  <!-- Removed as requested -->
+
+  <!-- Bottom-Right Floating Music Toggle Button -->
+  <button id="music-toggle-btn" type="button" aria-label="Toggle background music" class="fixed bottom-5 right-5 z-40 w-12 h-12 rounded-full shimmer-btn flex items-center justify-center shadow-xl">
+    <svg id="music-play-icon" class="w-5 h-5 text-royal-deep" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+      <path d="M8 5v14l11-7z" />
+    </svg>
+    <div id="music-eq" class="hidden items-end gap-0.5 h-5" aria-hidden="true">
+      <span class="eq-bar h-2"></span>
+      <span class="eq-bar h-4"></span>
+      <span class="eq-bar h-3"></span>
+    </div>
+  </button>
+
+  <!-- Toast Notification -->
+  <div id="toast" class="fixed top-5 left-1/2 -translate-x-1/2 z-50 hidden px-5 py-2.5 rounded-full bg-royal-deep text-gold-soft border border-gold-antique text-sm font-medium shadow-xl"></div>
+
+  <!-- Live Customization Modal -->
+  <div id="editor-modal" class="fixed inset-0 z-50 hidden items-center justify-center bg-black/70 p-4">
+    <div class="gold-card w-full max-w-md rounded-3xl p-6 text-royal-deep max-h-[90vh] overflow-y-auto custom-scroll">
+      <div class="flex items-center justify-between mb-4">
+        <h3 class="font-display text-xl font-bold">Customize Invitation</h3>
+        <button id="close-editor-btn" type="button" class="text-royal-deep font-bold text-lg px-2" aria-label="Close">✕</button>
+      </div>
+      <form id="editor-form" class="space-y-3 text-sm">
+        <div>
+          <label class="block font-semibold mb-1">Groom Name</label>
+          <input id="input-groom" type="text" class="w-full rounded-xl border border-gold-antique/70 px-3 py-2 bg-white" />
+        </div>
+        <div>
+          <label class="block font-semibold mb-1">Bride Name</label>
+          <input id="input-bride" type="text" class="w-full rounded-xl border border-gold-antique/70 px-3 py-2 bg-white" />
+        </div>
+        <div>
+          <label class="block font-semibold mb-1">Muhurtham Date &amp; Time</label>
+          <input id="input-datetime" type="datetime-local" class="w-full rounded-xl border border-gold-antique/70 px-3 py-2 bg-white" />
+        </div>
+        <div>
+          <label class="block font-semibold mb-1">Venue Name</label>
+          <input id="input-venue" type="text" class="w-full rounded-xl border border-gold-antique/70 px-3 py-2 bg-white" />
+        </div>
+        <div>
+          <label class="block font-semibold mb-1">City / Address (for Maps)</label>
+          <input id="input-address" type="text" class="w-full rounded-xl border border-gold-antique/70 px-3 py-2 bg-white" />
+        </div>
+        <div>
+          <label class="block font-semibold mb-1">Local Audio Preview (Optional)</label>
+          <input id="input-audio-file" type="file" accept="audio/*" class="w-full rounded-xl border border-gold-antique/70 px-3 py-2 bg-white text-xs" />
+        </div>
+        <button type="submit" class="shimmer-btn w-full py-3 rounded-full text-royal-deep font-semibold shadow-md mt-2">
+          Apply Changes Live
+        </button>
+      </form>
+    </div>
+  </div>
+
+  <!-- Hosted/Uploaded Audio Track (with Web Audio synth fallback) -->
+  <audio id="wedding-audio" src="assets/wedding-music.mp3" loop preload="metadata"></audio>
+
+  <script>
+    const WEDDING_CONFIG = {
+      groomName: "Gowtham Prasath",
+      brideName: "Tharani",
+      weddingISO: "2027-02-10T09:00",
+      venueName: "No. 3 Hall, Aysha Mahal",
+      venueAddress: "Kuniyamuthur",
+      mapsUrl: "https://www.google.com/maps/search/?api=1&query=Aysha+Mahal+10+Palakkad+Coimbatore+Rd+Kasthuri+Nagar+Kuniyamuthur+Coimbatore+Tamil+Nadu+641008"
+    };
+
+    function showToast(message) {
+      const toast = document.getElementById("toast");
+      if (!toast) return;
+      toast.textContent = message;
+      toast.classList.remove("hidden");
+      clearTimeout(showToast._timer);
+      showToast._timer = setTimeout(() => toast.classList.add("hidden"), 2800);
+    }
+
+    // 1. Render Mango Leaf Toranam Garland
+    function renderToranam() {
+      const container = document.getElementById("toranam-garland");
+      if (!container) return;
+      const count = Math.max(8, Math.floor(window.innerWidth / 64));
+      let html = "";
+      for (let i = 0; i < count; i++) {
+        html += `
+          <svg class="w-12 sm:w-16 h-12 shrink-0 -mx-1" viewBox="0 0 64 56" fill="none" aria-hidden="true">
+            <path d="M0 6 Q32 16 64 6" stroke="#d4af37" stroke-width="3" />
+            <path d="M32 10 Q48 28 32 52 Q16 28 32 10 Z" fill="${i % 2 === 0 ? '#3E7B35' : '#2D5A27'}" />
+            <circle cx="32" cy="11" r="4" fill="#f3d778" />
+          </svg>
+        `;
+      }
+      container.innerHTML = html;
+    }
+
+    // 2. Falling Jasmine & Marigold Petals
+    function initPetals() {
+      const container = document.getElementById("petals-container");
+      if (!container) return;
+      const colors = ["#fffdf7", "#f3d778", "#e8a838"];
+      for (let i = 0; i < 16; i++) {
+        const el = document.createElement("div");
+        el.className = "petal";
+        const size = 8 + Math.random() * 8;
+        el.style.left = `${Math.random() * 100}%`;
+        el.style.animationDuration = `${8 + Math.random() * 8}s`;
+        el.style.animationDelay = `${Math.random() * 8}s`;
+        el.innerHTML = `<svg width="${size}" height="${size}" viewBox="0 0 20 20"><ellipse cx="10" cy="10" rx="8" ry="5" fill="${colors[i % colors.length]}" /></svg>`;
+        container.appendChild(el);
+      }
+    }
+
+    // 3. Apply Couple & Venue Details + Google Calendar Links
+    function applyWeddingDetails() {
+      const { groomName, brideName, venueName, venueAddress, mapsUrl } = WEDDING_CONFIG;
+      document.title = `Shubha Vivaham | ${groomName} & ${brideName}`;
+
+      const coverNames = document.getElementById("cover-couple-names");
+      if (coverNames) {
+        coverNames.innerHTML = `${groomName}<br /><span class="font-serif italic text-2xl sm:text-3xl text-gold-soft">&amp;</span><br />${brideName}`;
+      }
+
+      const heroNames = document.getElementById("hero-couple-names");
+      if (heroNames) {
+        heroNames.innerHTML = `${groomName}<br /><span class="font-serif italic text-2xl sm:text-4xl text-gold-soft">&amp;</span><br />${brideName}`;
+      }
+
+      const footerNames = document.getElementById("footer-couple-names");
+      if (footerNames) footerNames.textContent = `${groomName} & ${brideName}`;
+
+      const recVenue = document.getElementById("reception-venue-text");
+      if (recVenue) recVenue.textContent = `${venueName} • ${venueAddress}`;
+
+      const muhVenue = document.getElementById("muhurtham-venue-text");
+      if (muhVenue) muhVenue.textContent = `${venueName} • ${venueAddress}`;
+
+      const mapSub = document.getElementById("map-venue-subtitle");
+      if (mapSub) mapSub.textContent = `${venueName}, ${venueAddress} — Tap to open in Google Maps`;
+
+      const recLink = document.getElementById("gcal-reception-link");
+      if (recLink) {
+        const params = new URLSearchParams({
+          action: "TEMPLATE",
+          text: `Reception — ${groomName} & ${brideName}`,
+          dates: "20270209T123000Z/20270209T153000Z",
+          location: mapsUrl,
+          details: `Reception at ${venueName}, ${venueAddress}. Maps: ${mapsUrl}`
+        });
+        recLink.href = `https://calendar.google.com/calendar/render?${params.toString()}`;
+      }
+
+      const muhLink = document.getElementById("gcal-muhurtham-link");
+      if (muhLink) {
+        const params = new URLSearchParams({
+          action: "TEMPLATE",
+          text: `Muhurtham — ${groomName} & ${brideName}`,
+          dates: "20270210T033000Z/20270210T050000Z",
+          location: mapsUrl,
+          details: `Muhurtham at ${venueName}, ${venueAddress}. Maps: ${mapsUrl}`
+        });
+        muhLink.href = `https://calendar.google.com/calendar/render?${params.toString()}`;
+      }
+    }
+
+    // 4. Countdown Timer to Muhurtham (IST +05:30)
+    function updateCountdown() {
+      const target = new Date(`${WEDDING_CONFIG.weddingISO}:00+05:30`).getTime();
+      const now = Date.now();
+      const diff = Math.max(0, target - now);
+
+      const days = Math.floor(diff / (1000 * 60 * 60 * 24));
+      const hours = Math.floor((diff / (1000 * 60 * 60)) % 24);
+      const mins = Math.floor((diff / (1000 * 60)) % 60);
+      const secs = Math.floor((diff / 1000) % 60);
+
+      document.getElementById("cd-days").textContent = String(days).padStart(2, "0");
+      document.getElementById("cd-hours").textContent = String(hours).padStart(2, "0");
+      document.getElementById("cd-mins").textContent = String(mins).padStart(2, "0");
+      document.getElementById("cd-secs").textContent = String(secs).padStart(2, "0");
+    }
+
+    // 5. Audio Engine: Hosted/Uploaded <audio> with Web Audio Carnatic synth fallback
+    const weddingAudio = document.getElementById("wedding-audio");
+    let audioCtx = null;
+    let isPlaying = false;
+    let usingFileAudio = false;
+    let droneGain = null;
+    let melodyTimer = null;
+
+    function startSynthFallback() {
+      try {
+        if (!audioCtx) {
+          const AudioContext = window.AudioContext || window.webkitAudioContext;
+          audioCtx = new AudioContext();
+        }
+        if (audioCtx.state === "suspended") {
+          audioCtx.resume();
+        }
+
+        if (!droneGain) {
+          droneGain = audioCtx.createGain();
+          droneGain.gain.setValueAtTime(0.035, audioCtx.currentTime);
+          droneGain.connect(audioCtx.destination);
+          [130.81, 196.00, 261.63].forEach((f) => {
+            const osc = audioCtx.createOscillator();
+            osc.type = "sine";
+            osc.frequency.setValueAtTime(f, audioCtx.currentTime);
+            osc.connect(droneGain);
+            osc.start();
+          });
+        }
+
+        const mohanamScale = [261.63, 293.66, 329.63, 392.00, 440.00, 523.25];
+        const playNote = () => {
+          if (!isPlaying || usingFileAudio || !audioCtx) return;
+          const osc = audioCtx.createOscillator();
+          const g = audioCtx.createGain();
+          const freq = mohanamScale[Math.floor(Math.random() * mohanamScale.length)];
+
+          osc.type = "triangle";
+          osc.frequency.setValueAtTime(freq, audioCtx.currentTime);
+          g.gain.setValueAtTime(0.0001, audioCtx.currentTime);
+          g.gain.exponentialRampToValueAtTime(0.04, audioCtx.currentTime + 0.6);
+          g.gain.exponentialRampToValueAtTime(0.0001, audioCtx.currentTime + 2.8);
+
+          osc.connect(g);
+          g.connect(audioCtx.destination);
+          osc.start();
+          osc.stop(audioCtx.currentTime + 3.0);
+
+          melodyTimer = setTimeout(playNote, 1800 + Math.random() * 1400);
+        };
+        if (melodyTimer) clearTimeout(melodyTimer);
+        playNote();
+      } catch (err) {
+        // Ignore audio errors in restricted sandboxes
+      }
+    }
+
+    function setAudioUiState(playing) {
+      const playIcon = document.getElementById("music-play-icon");
+      const eq = document.getElementById("music-eq");
+      isPlaying = playing;
+      if (!playIcon || !eq) return;
+      if (playing) {
+        playIcon.classList.add("hidden");
+        eq.classList.remove("hidden");
+        eq.classList.add("flex", "playing");
+      } else {
+        playIcon.classList.remove("hidden");
+        eq.classList.add("hidden");
+        eq.classList.remove("flex", "playing");
+      }
+    }
+
+    function playWeddingAudio() {
+      if (!weddingAudio) {
+        usingFileAudio = false;
+        setAudioUiState(true);
+        startSynthFallback();
+        return;
+      }
+
+      weddingAudio.play().then(() => {
+        usingFileAudio = true;
+        if (audioCtx) audioCtx.suspend();
+        if (melodyTimer) clearTimeout(melodyTimer);
+        setAudioUiState(true);
+      }).catch(() => {
+        usingFileAudio = false;
+        setAudioUiState(true);
+        startSynthFallback();
+      });
+    }
+
+    function pauseWeddingAudio() {
+      if (weddingAudio && !weddingAudio.paused) weddingAudio.pause();
+      if (audioCtx) audioCtx.suspend();
+      if (melodyTimer) clearTimeout(melodyTimer);
+      setAudioUiState(false);
+    }
+
+    function toggleMusic() {
+      if (isPlaying) pauseWeddingAudio();
+      else playWeddingAudio();
+    }
+
+    // Automatically pause BGM when the tab loses focus and resume when returning
+    let wasPlayingBeforeHide = false;
+    document.addEventListener("visibilitychange", () => {
+      if (document.hidden) {
+        wasPlayingBeforeHide = isPlaying;
+        if (isPlaying) pauseWeddingAudio();
+      } else if (wasPlayingBeforeHide) {
+        wasPlayingBeforeHide = false;
+        playWeddingAudio();
+      }
+    });
+
+    // 7. Customization Modal Handlers
+    const modal = document.getElementById("editor-modal");
+    document.getElementById("open-editor-btn")?.addEventListener("click", () => {
+      document.getElementById("input-groom").value = WEDDING_CONFIG.groomName;
+      document.getElementById("input-bride").value = WEDDING_CONFIG.brideName;
+      document.getElementById("input-datetime").value = WEDDING_CONFIG.weddingISO;
+      document.getElementById("input-venue").value = WEDDING_CONFIG.venueName;
+      document.getElementById("input-address").value = WEDDING_CONFIG.venueAddress;
+      modal.classList.remove("hidden");
+      modal.classList.add("flex");
+    });
+
+    document.getElementById("close-editor-btn")?.addEventListener("click", () => {
+      modal.classList.add("hidden");
+      modal.classList.remove("flex");
+    });
+
+    document.getElementById("editor-form")?.addEventListener("submit", (e) => {
+      e.preventDefault();
+      WEDDING_CONFIG.groomName = document.getElementById("input-groom").value.trim() || "Gowtham Prasath";
+      WEDDING_CONFIG.brideName = document.getElementById("input-bride").value.trim() || "Tharani";
+      WEDDING_CONFIG.weddingISO = document.getElementById("input-datetime").value || WEDDING_CONFIG.weddingISO;
+      WEDDING_CONFIG.venueName = document.getElementById("input-venue").value.trim() || WEDDING_CONFIG.venueName;
+      WEDDING_CONFIG.venueAddress = document.getElementById("input-address").value.trim() || WEDDING_CONFIG.venueAddress;
+
+      const audioInput = document.getElementById("input-audio-file");
+      const file = audioInput && audioInput.files && audioInput.files[0];
+      if (file && weddingAudio) {
+        if (weddingAudio.src && weddingAudio.src.startsWith("blob:")) {
+          URL.revokeObjectURL(weddingAudio.src);
+        }
+        weddingAudio.src = URL.createObjectURL(file);
+        weddingAudio.load();
+        playWeddingAudio();
+      }
+
+      applyWeddingDetails();
+      updateCountdown();
+      modal.classList.add("hidden");
+      modal.classList.remove("flex");
+      showToast("Wedding details updated!");
+    });
+
+    document.getElementById("music-toggle-btn")?.addEventListener("click", toggleMusic);
+
+    // 8. Secret 5-Second Hold Animation vs Normal Tap on "Open Invitation"
+    const openInvBtn = document.getElementById("open-invitation-btn");
+    const openHoldBar = document.getElementById("open-hold-bar");
+    const moonOverlay = document.getElementById("moon-story-overlay");
+    const storyCaption = document.getElementById("story-caption");
+    const storyBoy = document.getElementById("story-boy");
+    const storyRocket = document.getElementById("story-rocket");
+    const storyRocketFlame = document.getElementById("story-rocket-flame");
+    const storyBouquet = document.getElementById("story-bouquet");
+
+    let holdTimer = null;
+    let holdProgressInterval = null;
+    let holdTriggered = false;
+    let storyTimers = [];
+
+    function clearStoryTimers() {
+      storyTimers.forEach((t) => clearTimeout(t));
+      storyTimers = [];
+    }
+
+    function playMoonStory() {
+      if (!moonOverlay) return;
+      clearStoryTimers();
+
+      // Reset animation classes so replay always works cleanly
+      storyBoy?.classList.remove("boy-trip-animate");
+      storyRocket?.classList.remove("rocket-animate");
+      storyRocketFlame?.classList.remove("rocket-flame-animate");
+      storyBouquet?.classList.remove("bouquet-animate");
+      storyBoy?.setAttribute("opacity", "1");
+      storyRocket?.setAttribute("opacity", "1");
+      storyRocketFlame?.setAttribute("opacity", "0");
+      storyBouquet?.setAttribute("opacity", "0");
+
+      moonOverlay.classList.remove("hidden");
+      moonOverlay.classList.add("flex");
+      if (storyCaption) storyCaption.textContent = 'Tharani: "How much do you love me?"';
+
+      storyTimers.push(setTimeout(() => {
+        if (storyRocket) void storyRocket.offsetWidth; // trigger reflow
+        storyBoy?.classList.add("boy-trip-animate");
+        storyRocket?.classList.add("rocket-animate");
+        storyRocketFlame?.classList.add("rocket-flame-animate");
+        storyBouquet?.classList.add("bouquet-animate");
+      }, 1500));
+
+      storyTimers.push(setTimeout(() => {
+        if (storyCaption) storyCaption.textContent = 'Gowtham: "I love you to the moon and back!" 💐';
+        storyBouquet?.setAttribute("opacity", "1");
+      }, 8600));
+    }
+
+    function cancelHold() {
+      if (holdTimer) { clearTimeout(holdTimer); holdTimer = null; }
+      if (holdProgressInterval) { clearInterval(holdProgressInterval); holdProgressInterval = null; }
+      if (openHoldBar) openHoldBar.style.width = "0%";
+    }
+
+    function startHold(e) {
+      if (holdTimer) return;
+      holdTriggered = false;
+      const startTime = Date.now();
+      const duration = 5000;
+
+      holdProgressInterval = setInterval(() => {
+        const pct = Math.min(100, ((Date.now() - startTime) / duration) * 100);
+        if (openHoldBar) openHoldBar.style.width = `${pct}%`;
+      }, 60);
+
+      holdTimer = setTimeout(() => {
+        holdTriggered = true;
+        cancelHold();
+        playMoonStory();
+      }, duration);
+    }
+
+    function openInvitation() {
+      const curtain = document.getElementById("intro-curtain");
+      if (curtain) curtain.classList.add("opened");
+      document.body.classList.remove("overflow-hidden");
+      if (!isPlaying) playWeddingAudio();
+    }
+
+    if (openInvBtn) {
+      openInvBtn.addEventListener("contextmenu", (e) => e.preventDefault());
+      openInvBtn.addEventListener("pointerdown", startHold);
+      openInvBtn.addEventListener("pointerup", cancelHold);
+      openInvBtn.addEventListener("pointerleave", cancelHold);
+      openInvBtn.addEventListener("pointercancel", cancelHold);
+      openInvBtn.addEventListener("touchstart", startHold, { passive: true });
+      openInvBtn.addEventListener("touchend", () => {
+        if (!holdTriggered) {
+          cancelHold();
+          openInvitation();
+        }
+      });
+      openInvBtn.addEventListener("touchcancel", cancelHold);
+
+      openInvBtn.addEventListener("click", () => {
+        if (holdTriggered) {
+          holdTriggered = false;
+          return;
+        }
+        cancelHold();
+        openInvitation();
+      });
+    }
+
+    document.getElementById("replay-moon-story-btn")?.addEventListener("click", playMoonStory);
+    document.getElementById("close-moon-story-btn")?.addEventListener("click", () => {
+      clearStoryTimers();
+      moonOverlay?.classList.add("hidden");
+      moonOverlay?.classList.remove("flex");
+    });
+
+    // Let native <a href> links open Google Maps directly on mobile,
+    // and add target="_blank" on desktop/laptop devices.
+    function applyMapsLinkTargets() {
+      const isMobile =
+        /Android|webOS|iPhone|iPad|iPod|BlackBerry|IEMobile|Opera Mini/i.test(navigator.userAgent) ||
+        (navigator.maxTouchPoints > 1 && /Macintosh/i.test(navigator.userAgent)) ||
+        window.matchMedia("(pointer: coarse)").matches ||
+        window.innerWidth <= 1024;
+      document.querySelectorAll("a[data-maps-link]").forEach((link) => {
+        if (isMobile) {
+          link.removeAttribute("target");
+          link.removeAttribute("rel");
+        } else {
+          link.setAttribute("target", "_blank");
+          link.setAttribute("rel", "noopener noreferrer");
+        }
+      });
+    }
+
+    window.addEventListener("DOMContentLoaded", () => {
+      renderToranam();
+      initPetals();
+      applyWeddingDetails();
+      applyMapsLinkTargets();
+      updateCountdown();
+      setInterval(updateCountdown, 1000);
+    });
+  </script>
+</body>
+</html>
