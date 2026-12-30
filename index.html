@@ -3,16 +3,19 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Shubha Vivaham | Gowtham Prasath &amp; Tharani</title>
+  <title>திருமண அழைப்பிதழ் | Gowtham Prasath &amp; Tharani</title>
 
   <!-- WhatsApp / Open Graph Link Preview Tags -->
   <meta property="og:type" content="website" />
   <meta property="og:url" content="https://gowthamgp.github.io/tharani-gowtham/" />
-  <meta property="og:title" content="Shubha Vivaham | Gowtham Prasath & Tharani" />
+  <meta property="og:title" content="திருமண அழைப்பிதழ் | Gowtham Prasath & Tharani" />
   <meta property="og:description" content="You're invited! Reception: Feb 9 (6–9 PM) • Muhurtham: Feb 10 (9–10:30 AM) at Aysha Mahal, Kuniyamuthur, Coimbatore." />
   <meta property="og:image" content="https://gowthamgp.github.io/tharani-gowtham/assets/whatsapp-preview.jpg" />
+  <meta property="og:image:type" content="image/jpeg" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
   <meta name="twitter:card" content="summary_large_image" />
-  <meta name="twitter:title" content="Shubha Vivaham | Gowtham Prasath & Tharani" />
+  <meta name="twitter:title" content="திருமண அழைப்பிதழ் | Gowtham Prasath & Tharani" />
   <meta name="twitter:description" content="Feb 9–10, 2027 • No. 3 Hall, Aysha Mahal, Kuniyamuthur, Coimbatore." />
   <meta name="twitter:image" content="https://gowthamgp.github.io/tharani-gowtham/assets/whatsapp-preview.jpg" />
 
@@ -22,7 +25,7 @@
   <!-- Google Fonts -->
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Cinzel+Decorative:wght@400;700;900&family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500&family=Great+Vibes&family=Inter:wght@400;500;600&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Anek+Tamil:wght@500;600;700&family=Cinzel+Decorative:wght@400;700;900&family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500&family=Great+Vibes&family=Inter:wght@400;500;600&display=swap" rel="stylesheet" />
 
   <script>
     tailwind.config = {
@@ -56,6 +59,7 @@
             display: ['"Cinzel Decorative"', 'serif'],
             serif: ['"Cormorant Garamond"', 'serif'],
             script: ['"Great Vibes"', 'cursive'],
+            tamil: ['"Anek Tamil"', 'serif'],
             sans: ['"Inter"', 'sans-serif']
           }
         }
@@ -231,8 +235,8 @@
     <div class="door-panel door-right absolute inset-y-0 right-0 w-1/2 border-l-2 border-gold-antique/60 kolam-bg"></div>
 
     <div id="intro-content" class="relative z-10 w-full max-w-md sm:max-w-lg mx-4 px-5 sm:px-8 py-6 sm:py-8 rounded-3xl bg-royal-deep/90 border-2 border-gold-antique/80 shadow-2xl text-center overflow-visible">
-      <p class="font-display text-xs sm:text-sm tracking-[0.28em] text-gold-soft uppercase mb-2">
-        Shubha Vivaham
+      <p class="font-tamil font-semibold text-base sm:text-lg tracking-[0.18em] text-gold-soft drop-shadow-[0_2px_6px_rgba(212,175,55,0.45)] mb-2">
+        திருமண அழைப்பிதழ்
       </p>
 
       <!-- Glowing Diya Emblem -->
@@ -339,8 +343,8 @@
 
     <!-- Hero Section -->
     <section class="text-center py-8 sm:py-12">
-      <p class="font-display text-xs sm:text-sm tracking-[0.3em] text-gold-soft uppercase mb-3">
-        Kalyana Vaibhogame
+      <p class="font-tamil font-semibold text-base sm:text-lg tracking-[0.18em] text-gold-soft drop-shadow-[0_2px_6px_rgba(212,175,55,0.45)] mb-3">
+        கல்யாண வைபோகம்
       </p>
       <p class="font-serif italic text-lg sm:text-xl text-ivory-sandal max-w-xl mx-auto mb-6">
         With the blessings of the Almighty and our elders, we joyfully invite you to celebrate the union of
@@ -440,17 +444,6 @@
           </a>
         </div>
       </article>
-    </section>
-
-    <!-- Calendar Reminder Section (.ics with 1-week VALARM) -->
-    <section class="gold-card rounded-3xl p-6 sm:p-8 text-center my-8">
-      <h3 class="font-display text-xl sm:text-2xl font-bold text-gold-soft">Save the Dates</h3>
-      <p class="font-serif text-lg text-ivory-sandal mt-2 max-w-xl mx-auto">
-        Download the calendar invite to automatically include a <strong class="text-gold-soft">1-week prior reminder</strong> in Google Calendar, Apple Calendar, or Outlook.
-      </p>
-      <button id="download-ics-btn" type="button" class="shimmer-btn mt-5 inline-flex items-center gap-2 px-7 py-3 rounded-full text-royal-deep font-semibold text-sm shadow">
-        Download .ics Invite (1-Week Reminder)
-      </button>
     </section>
 
     <!-- Map & Location Section -->
@@ -597,56 +590,7 @@
       document.getElementById("cd-secs").textContent = String(Math.floor((diff / 1000) % 60)).padStart(2, "0");
     }
 
-    // 5. Download .ics Calendar Invite with 1-Week Prior VALARM
-    function downloadICSInvite() {
-      const ics = [
-        "BEGIN:VCALENDAR",
-        "VERSION:2.0",
-        "PRODID:-//Shubha Vivaham//Wedding Invitation//EN",
-        "BEGIN:VEVENT",
-        "UID:reception-20270209@shubhavivaham",
-        "DTSTAMP:20261230T090000Z",
-        "DTSTART:20270209T123000Z",
-        "DTEND:20270209T153000Z",
-        "SUMMARY:Reception — Gowtham Prasath & Tharani",
-        `LOCATION:${VENUE_TEXT}`,
-        `DESCRIPTION:Reception at ${VENUE_TEXT}. Maps: ${MAPS_URL}`,
-        "BEGIN:VALARM",
-        "ACTION:DISPLAY",
-        "DESCRIPTION:Wedding Reception in 1 week",
-        "TRIGGER:-P7D",
-        "END:VALARM",
-        "END:VEVENT",
-        "BEGIN:VEVENT",
-        "UID:muhurtham-20270210@shubhavivaham",
-        "DTSTAMP:20261230T090000Z",
-        "DTSTART:20270210T033000Z",
-        "DTEND:20270210T050000Z",
-        "SUMMARY:Muhurtham — Gowtham Prasath & Tharani",
-        `LOCATION:${VENUE_TEXT}`,
-        `DESCRIPTION:Muhurtham at ${VENUE_TEXT}. Maps: ${MAPS_URL}`,
-        "BEGIN:VALARM",
-        "ACTION:DISPLAY",
-        "DESCRIPTION:Wedding Muhurtham in 1 week",
-        "TRIGGER:-P7D",
-        "END:VALARM",
-        "END:VEVENT",
-        "END:VCALENDAR"
-      ].join("\r\n");
-
-      const blob = new Blob([ics], { type: "text/calendar;charset=utf-8" });
-      const url = URL.createObjectURL(blob);
-      const a = document.createElement("a");
-      a.href = url;
-      a.download = "Gowtham-Tharani-Wedding.ics";
-      document.body.appendChild(a);
-      a.click();
-      document.body.removeChild(a);
-      URL.revokeObjectURL(url);
-      showToast("Calendar invite downloaded (1-week reminder included)");
-    }
-
-    // 6. Audio Engine with Tab Visibility Auto-Pause / Resume
+    // 5. Audio Engine with Tab Visibility Auto-Pause / Resume
     const weddingAudio = document.getElementById("wedding-audio");
     let isPlaying = false;
     let wasPlayingBeforeHide = false;
@@ -694,7 +638,7 @@
       }
     });
 
-    // 7. Device Check for Google Maps Links (Mobile = direct handoff, Desktop = new tab)
+    // 6. Device Check for Google Maps Links (Mobile = direct handoff, Desktop = new tab)
     function applyMapsLinkTargets() {
       const isMobile =
         /Android|iPhone|iPad|iPod/i.test(navigator.userAgent) ||
@@ -712,7 +656,7 @@
       });
     }
 
-    // 8. Secret Moon Story Animation (Long-press Open Invitation button)
+    // 7. Secret Moon Story Animation (Long-press Open Invitation button)
     const moonOverlay = document.getElementById("moon-story-overlay");
     const moonCaption = document.getElementById("moon-story-caption");
     let moonTimers = [];
@@ -780,7 +724,6 @@
       moonOverlay?.classList.remove("flex");
     });
 
-    document.getElementById("download-ics-btn")?.addEventListener("click", downloadICSInvite);
     document.getElementById("music-toggle-btn")?.addEventListener("click", toggleMusic);
 
     window.addEventListener("DOMContentLoaded", () => {
